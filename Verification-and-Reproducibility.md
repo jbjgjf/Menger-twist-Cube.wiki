@@ -78,4 +78,4 @@ npm run bench -- --algorithm=level2-slice-reduction --level=2 --count=10 --lengt
 
 ### God's number
 
-Level 3 では \(G_3\ge 3206\) という下界がありますが、意味のある上界や正確な値は分かっていません。Level 2 についても現行物理モデルの到達可能状態数を改めて数える必要があります。
+Level 3 では $G_3\ge 3206$ という下界がありますが、意味のある上界や正確な値は分かっていません。Level 2 についても現行物理モデルの到達可能状態数を改めて数える必要があります。
